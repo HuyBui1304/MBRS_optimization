@@ -12,9 +12,9 @@ Research code and experiment outputs for optimizing Mapper/Rough Set workflows.
 ## Setup
 
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 ```
 
 The scripts add the local `kepler-mapper` folder to `sys.path`, so no separate package install is required for the bundled custom `kmapper`.
@@ -25,13 +25,32 @@ Run all baseline comparisons:
 
 ```bash
 cd code/optimize_mapper_roughset/mapper/baseline
-python run_all_baselines.py
+python3 run_all_baselines.py
 ```
 
 Summarize PSO result logs:
 
 ```bash
-python extract_pso_results.py
+python3 extract_pso_results.py
 ```
 
 Notebook outputs have been cleared to keep the repository small. Re-run notebooks locally to regenerate figures and outputs.
+
+## Quality checks
+
+Compile the project files without writing bytecode outside the repository:
+
+```bash
+PYTHONPYCACHEPREFIX=.pycache python3 -m compileall \
+  extract_pso_results.py \
+  code/optimize_mapper_roughset/mapper/baseline \
+  code/optimize_mapper_roughset/kepler-mapper/kmapper
+```
+
+If development tools are installed, format and lint with:
+
+```bash
+python3 -m pip install -r requirements-dev.txt
+python3 -m black extract_pso_results.py code/optimize_mapper_roughset/mapper/baseline
+python3 -m ruff check extract_pso_results.py code/optimize_mapper_roughset/mapper/baseline
+```

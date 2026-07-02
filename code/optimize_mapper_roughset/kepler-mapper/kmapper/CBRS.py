@@ -1,6 +1,7 @@
-# CBRS.py
-import numpy as np
 from collections import defaultdict
+
+import numpy as np
+
 
 def compute_apr_and_gamma(covering, y):
     n = len(y)
@@ -60,7 +61,6 @@ def build_derived_coverings(C, X):
         [set(K) for K in C_union]
     )
 
-import numpy as np
 
 def lower_approx_counts(C, y):
     """

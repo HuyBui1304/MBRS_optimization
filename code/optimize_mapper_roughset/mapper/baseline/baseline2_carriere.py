@@ -13,15 +13,15 @@ không tối ưu hóa hàm mục tiêu.
 Kết quả: 1 cấu hình (N, p) duy nhất / dataset.
 """
 
-import os, sys, time
+import os
+import sys
+import time
+
 import numpy as np
 import pandas as pd
-from scipy.spatial.distance import cdist
-from sklearn.neighbors import BallTree
-from sklearn.preprocessing import MinMaxScaler, LabelEncoder
-from sklearn.decomposition import PCA
 from sklearn.cluster import KMeans
-from sklearn import datasets
+from sklearn.decomposition import PCA
+from sklearn.neighbors import BallTree
 
 # --- Thêm path kepler-mapper custom ---
 KEPLER_PATH = os.path.abspath(
@@ -31,6 +31,7 @@ sys.path.insert(0, KEPLER_PATH)
 
 import kmapper as km
 from kmapper.CBRS import compute_apr_and_gamma
+from data_loader import DATASET_CONFIGS, load_all_datasets
 
 # ========== CẤU HÌNH ==========
 SEED = 42
@@ -39,76 +40,6 @@ np.random.seed(SEED)
 GAIN = 0.4          # g ∈ (1/3, 1/2), chuẩn nhất
 BETA = 0.001        # β > 0 nhỏ cho subsampling
 K_SUBSAMPLE = 50    # số lần lặp lấy mẫu con
-
-# Khớp với pipeline chính
-DATASET_CONFIGS = {
-    "iris":           {"n_clusters": 3, "alpha": 0.15},
-    "wine":           {"n_clusters": 3, "alpha": 0.2},
-    "breast_cancer":  {"n_clusters": 2, "alpha": 0.5},
-    "lung_cancer":    {"n_clusters": 2, "alpha": 0.7},
-    "heart":          {"n_clusters": 2, "alpha": 0.9},
-    "cancer_patient": {"n_clusters": 3, "alpha": 0.8},
-}
-
-
-def load_all_datasets():
-    """Load tất cả 6 datasets giống pipeline chính."""
-    all_data = {}
-
-    # Iris
-    data = datasets.load_iris()
-    X, y = data.data, data.target
-    all_data["iris"] = (MinMaxScaler().fit_transform(X), y)
-
-    # Wine
-    data = datasets.load_wine()
-    X, y = data.data, data.target
-    all_data["wine"] = (MinMaxScaler().fit_transform(X), y)
-
-    # Breast Cancer
-    data = datasets.load_breast_cancer()
-    X, y = data.data, data.target
-    all_data["breast_cancer"] = (MinMaxScaler().fit_transform(X), y)
-
-    # Lung Cancer
-    dataset_dir = os.path.abspath(
-        os.path.join(os.path.dirname(__file__), "..", "..", "..", "dataset")
-    )
-    lung_path = os.path.join(dataset_dir, "survey lung cancer.csv")
-    if os.path.exists(lung_path):
-        df = pd.read_csv(lung_path)
-        le = LabelEncoder()
-        for col in df.columns:
-            if df[col].dtype == "object":
-                df[col] = le.fit_transform(df[col])
-        X = df.drop(columns=["LUNG_CANCER"]).values
-        y = df["LUNG_CANCER"].values
-        all_data["lung_cancer"] = (MinMaxScaler().fit_transform(X), y)
-    else:
-        print(f"[WARN] Lung cancer dataset not found at {lung_path}")
-
-    # Heart
-    heart_path = os.path.join(dataset_dir, "heart.csv")
-    if os.path.exists(heart_path):
-        df = pd.read_csv(heart_path)
-        X = df.drop(columns=["target"]).values
-        y = df["target"].values
-        all_data["heart"] = (MinMaxScaler().fit_transform(X), y)
-    else:
-        print(f"[WARN] Heart dataset not found at {heart_path}")
-
-    # Cancer Patient
-    patient_path = os.path.join(dataset_dir, "cancer patient data sets.xlsx")
-    if os.path.exists(patient_path):
-        df = pd.read_excel(patient_path, engine="openpyxl")
-        df["Patient Id"] = df["Patient Id"].astype(str).str.lstrip("P")
-        X = df.drop(columns=["Level"]).values
-        y = df["Level"].values
-        all_data["cancer_patient"] = (MinMaxScaler().fit_transform(X), y)
-    else:
-        print(f"[WARN] Cancer patient dataset not found at {patient_path}")
-
-    return all_data
 
 
 # =====================================================

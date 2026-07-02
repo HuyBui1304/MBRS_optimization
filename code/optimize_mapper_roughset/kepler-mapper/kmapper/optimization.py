@@ -8,7 +8,7 @@ from typing import Dict, List, Tuple, Union
 
 import numpy as np
 import kmapper as km
-from kmapper.CBRS import *  
+from kmapper.CBRS import compute_apr_and_gamma
 from sklearn.preprocessing import MinMaxScaler
 from sklearn.base import BaseEstimator
 from mealpy import FloatVar
