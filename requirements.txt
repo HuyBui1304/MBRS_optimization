@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+jinja2
+networkx
+gudhi
+tqdm
+mealpy
+openpyxl
+ipython

@@ -1,0 +1,14 @@
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.1, Kmax=None)
+
+=== BES ===
+Best N (n_cubes): 274
+Best overlap: 0.532
+Best gamma (Y): 0.902
+Best K = |C|: 350
+Objective F = gamma - 0.1*(K/|U|): 0.8401
+Reported fitness (minimized): 0.840070
+Last convergence epoch: 6
+Convergence time: 37.9474 seconds
+Total time: 108.4212 seconds
+

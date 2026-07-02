@@ -1,0 +1,11 @@
+=== BCMO_GRW ===
+(alpha=0.15, kmax=None)
+Best N (n_cubes): 21
+Best overlap: 0.417
+Best gamma (Y): 0.953
+Best K = |C|: 51
+Objective F = gamma - 0.15*(K/|U|): 0.9023
+Reported fitness (minimized): -0.902333
+Last convergence epoch: 2
+Convergence time: 1.0110 seconds
+Total time: 6.7397 seconds

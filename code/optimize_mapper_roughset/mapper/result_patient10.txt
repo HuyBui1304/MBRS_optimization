@@ -1,0 +1,855 @@
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== ABC ===
+Best N (n_cubes): 66
+Best overlap: 0.148
+Best gamma (Y): 0.986
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8948
+Reported fitness (minimized): 0.894800
+Last convergence epoch: 10
+Convergence time: 21.0952 seconds
+Total time: 38.3548 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== ACOR ===
+Best N (n_cubes): 66
+Best overlap: 0.140
+Best gamma (Y): 0.985
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8938
+Reported fitness (minimized): 0.893800
+Last convergence epoch: 3
+Convergence time: 4.6614 seconds
+Total time: 23.3069 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== AGTO ===
+Best N (n_cubes): 77
+Best overlap: 0.100
+Best gamma (Y): 0.991
+Best K = |C|: 123
+Objective F = gamma - 0.8*(K/|U|): 0.8926
+Reported fitness (minimized): 0.892600
+Last convergence epoch: 10
+Convergence time: 8.0649 seconds
+Total time: 14.6634 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== ALO ===
+Best N (n_cubes): 59
+Best overlap: 0.401
+Best gamma (Y): 0.969
+Best K = |C|: 117
+Objective F = gamma - 0.8*(K/|U|): 0.8754
+Reported fitness (minimized): 0.875400
+Last convergence epoch: 4
+Convergence time: 2.7972 seconds
+Total time: 11.1888 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== AO ===
+Best N (n_cubes): 33
+Best overlap: 0.101
+Best gamma (Y): 0.946
+Best K = |C|: 75
+Objective F = gamma - 0.8*(K/|U|): 0.8860
+Reported fitness (minimized): 0.886000
+Last convergence epoch: 8
+Convergence time: 8.8883 seconds
+Total time: 19.7517 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== ARO ===
+Best N (n_cubes): 77
+Best overlap: 0.100
+Best gamma (Y): 0.991
+Best K = |C|: 123
+Objective F = gamma - 0.8*(K/|U|): 0.8926
+Reported fitness (minimized): 0.892600
+Last convergence epoch: 3
+Convergence time: 2.8824 seconds
+Total time: 14.4122 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== AVOA ===
+Best N (n_cubes): 77
+Best overlap: 0.100
+Best gamma (Y): 0.991
+Best K = |C|: 123
+Objective F = gamma - 0.8*(K/|U|): 0.8926
+Reported fitness (minimized): 0.892600
+Last convergence epoch: 9
+Convergence time: 5.8736 seconds
+Total time: 11.7472 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== BA ===
+Best N (n_cubes): 88
+Best overlap: 0.118
+Best gamma (Y): 0.988
+Best K = |C|: 132
+Objective F = gamma - 0.8*(K/|U|): 0.8824
+Reported fitness (minimized): 0.882400
+Last convergence epoch: 0
+Convergence time: 0.3341 seconds
+Total time: 6.6815 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== BES ===
+Best N (n_cubes): 72
+Best overlap: 0.130
+Best gamma (Y): 0.990
+Best K = |C|: 117
+Objective F = gamma - 0.8*(K/|U|): 0.8964
+Reported fitness (minimized): 0.896400
+Last convergence epoch: 19
+Convergence time: 20.2215 seconds
+Total time: 20.2215 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== BFO ===
+Best N (n_cubes): 128
+Best overlap: 0.161
+Best gamma (Y): 0.982
+Best K = |C|: 162
+Objective F = gamma - 0.8*(K/|U|): 0.8524
+Reported fitness (minimized): 0.852400
+Last convergence epoch: 12
+Convergence time: 30.2193 seconds
+Total time: 46.4912 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== BSA ===
+Best N (n_cubes): 34
+Best overlap: 0.529
+Best gamma (Y): 0.950
+Best K = |C|: 87
+Objective F = gamma - 0.8*(K/|U|): 0.8804
+Reported fitness (minimized): 0.880400
+Last convergence epoch: 13
+Convergence time: 20.6731 seconds
+Total time: 29.5330 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== BeesA ===
+Best N (n_cubes): 44
+Best overlap: 0.204
+Best gamma (Y): 0.907
+Best K = |C|: 90
+Objective F = gamma - 0.8*(K/|U|): 0.8350
+Reported fitness (minimized): 0.884000
+Last convergence epoch: 5
+Convergence time: 9.0128 seconds
+Total time: 30.0427 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== COA ===
+Best N (n_cubes): 77
+Best overlap: 0.100
+Best gamma (Y): 0.991
+Best K = |C|: 123
+Objective F = gamma - 0.8*(K/|U|): 0.8926
+Reported fitness (minimized): 0.892600
+Last convergence epoch: 7
+Convergence time: 13.3852 seconds
+Total time: 33.4629 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== CSA ===
+Best N (n_cubes): 89
+Best overlap: 0.130
+Best gamma (Y): 0.975
+Best K = |C|: 132
+Objective F = gamma - 0.8*(K/|U|): 0.8694
+Reported fitness (minimized): 0.869400
+Last convergence epoch: 12
+Convergence time: 11.9876 seconds
+Total time: 18.4425 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== CSO ===
+Best N (n_cubes): 66
+Best overlap: 0.144
+Best gamma (Y): 0.986
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8948
+Reported fitness (minimized): 0.894800
+Last convergence epoch: 9
+Convergence time: 155.9892 seconds
+Total time: 311.9783 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== CoatiOA ===
+Best N (n_cubes): 72
+Best overlap: 0.146
+Best gamma (Y): 0.990
+Best K = |C|: 120
+Objective F = gamma - 0.8*(K/|U|): 0.8940
+Reported fitness (minimized): 0.894000
+Last convergence epoch: 10
+Convergence time: 22.4416 seconds
+Total time: 40.8030 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== DMOA ===
+Best N (n_cubes): 66
+Best overlap: 0.100
+Best gamma (Y): 0.983
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8918
+Reported fitness (minimized): 0.891800
+Last convergence epoch: 19
+Convergence time: 41.3633 seconds
+Total time: 41.3633 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== DO ===
+Best N (n_cubes): 133
+Best overlap: 0.185
+Best gamma (Y): 0.990
+Best K = |C|: 159
+Objective F = gamma - 0.8*(K/|U|): 0.8628
+Reported fitness (minimized): 0.862800
+Last convergence epoch: 8
+Convergence time: 10.9264 seconds
+Total time: 24.2808 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== EHO ===
+n_clans: 4 (fixed)
+Best N (n_cubes): 66
+Best overlap: 0.146
+Best gamma (Y): 0.986
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8948
+Reported fitness (minimized): 0.894800
+Last convergence epoch: 9
+Convergence time: 13.1460 seconds
+Total time: 26.2921 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== ESOA ===
+Best N (n_cubes): 77
+Best overlap: 0.100
+Best gamma (Y): 0.991
+Best K = |C|: 123
+Objective F = gamma - 0.8*(K/|U|): 0.8926
+Reported fitness (minimized): 0.892600
+Last convergence epoch: 1
+Convergence time: 2.6915 seconds
+Total time: 26.9147 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== FA ===
+Best N (n_cubes): 29
+Best overlap: 0.683
+Best gamma (Y): 0.962
+Best K = |C|: 81
+Objective F = gamma - 0.8*(K/|U|): 0.8972
+Reported fitness (minimized): 0.897200
+Last convergence epoch: 9
+Convergence time: 19.2583 seconds
+Total time: 38.5165 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== FFA ===
+Best N (n_cubes): 28
+Best overlap: 0.315
+Best gamma (Y): 0.950
+Best K = |C|: 69
+Objective F = gamma - 0.8*(K/|U|): 0.8948
+Reported fitness (minimized): 0.894800
+Last convergence epoch: 9
+Convergence time: 264.8337 seconds
+Total time: 529.6674 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== FFO ===
+Best N (n_cubes): 66
+Best overlap: 0.142
+Best gamma (Y): 0.986
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8948
+Reported fitness (minimized): 0.894800
+Last convergence epoch: 16
+Convergence time: 25.3220 seconds
+Total time: 29.7905 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== FOA ===
+Best N (n_cubes): 183
+Best overlap: 0.999
+Best gamma (Y): 0.000
+Best K = |C|: 549
+Objective F = gamma - 0.8*(K/|U|): -0.4392
+Reported fitness (minimized): 0.622600
+Last convergence epoch: 0
+Convergence time: 5.5288 seconds
+Total time: 110.5765 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== FOX ===
+Best N (n_cubes): 48
+Best overlap: 0.678
+Best gamma (Y): 0.959
+Best K = |C|: 117
+Objective F = gamma - 0.8*(K/|U|): 0.8654
+Reported fitness (minimized): 0.865400
+Last convergence epoch: 0
+Convergence time: 0.0997 seconds
+Total time: 1.9932 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== GJO ===
+Best N (n_cubes): 66
+Best overlap: 0.139
+Best gamma (Y): 0.985
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8938
+Reported fitness (minimized): 0.893800
+Last convergence epoch: 15
+Convergence time: 10.5202 seconds
+Total time: 13.1503 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== GOA ===
+Best N (n_cubes): 88
+Best overlap: 0.231
+Best gamma (Y): 0.983
+Best K = |C|: 132
+Objective F = gamma - 0.8*(K/|U|): 0.8774
+Reported fitness (minimized): 0.877400
+Last convergence epoch: 8
+Convergence time: 2.8961 seconds
+Total time: 6.4358 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== GTO ===
+Best N (n_cubes): 34
+Best overlap: 0.761
+Best gamma (Y): 0.974
+Best K = |C|: 99
+Objective F = gamma - 0.8*(K/|U|): 0.8948
+Reported fitness (minimized): 0.894800
+Last convergence epoch: 4
+Convergence time: 5.7644 seconds
+Total time: 23.0576 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== GWO ===
+Best N (n_cubes): 66
+Best overlap: 0.145
+Best gamma (Y): 0.986
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8948
+Reported fitness (minimized): 0.894800
+Last convergence epoch: 16
+Convergence time: 11.1029 seconds
+Total time: 13.0623 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== HBA ===
+Best N (n_cubes): 77
+Best overlap: 0.100
+Best gamma (Y): 0.991
+Best K = |C|: 123
+Objective F = gamma - 0.8*(K/|U|): 0.8926
+Reported fitness (minimized): 0.892600
+Last convergence epoch: 10
+Convergence time: 6.6253 seconds
+Total time: 12.0460 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== HGS ===
+Best N (n_cubes): 66
+Best overlap: 0.100
+Best gamma (Y): 0.983
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8918
+Reported fitness (minimized): 0.891800
+Last convergence epoch: 11
+Convergence time: 5.0147 seconds
+Total time: 8.3578 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== HHO ===
+Best N (n_cubes): 55
+Best overlap: 0.135
+Best gamma (Y): 0.981
+Best K = |C|: 111
+Objective F = gamma - 0.8*(K/|U|): 0.8922
+Reported fitness (minimized): 0.892200
+Last convergence epoch: 8
+Convergence time: 4.5625 seconds
+Total time: 10.1389 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== JA ===
+Best N (n_cubes): 77
+Best overlap: 0.100
+Best gamma (Y): 0.991
+Best K = |C|: 123
+Objective F = gamma - 0.8*(K/|U|): 0.8926
+Reported fitness (minimized): 0.892600
+Last convergence epoch: 7
+Convergence time: 4.4476 seconds
+Total time: 11.1190 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== MFO ===
+Best N (n_cubes): 44
+Best overlap: 0.187
+Best gamma (Y): 0.962
+Best K = |C|: 90
+Objective F = gamma - 0.8*(K/|U|): 0.8900
+Reported fitness (minimized): 0.890000
+Last convergence epoch: 18
+Convergence time: 13.8900 seconds
+Total time: 14.6210 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== MGO ===
+Best N (n_cubes): 77
+Best overlap: 0.100
+Best gamma (Y): 0.991
+Best K = |C|: 123
+Objective F = gamma - 0.8*(K/|U|): 0.8926
+Reported fitness (minimized): 0.892600
+Last convergence epoch: 2
+Convergence time: 11.8380 seconds
+Total time: 78.9197 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== MPA ===
+Best N (n_cubes): 77
+Best overlap: 0.100
+Best gamma (Y): 0.991
+Best K = |C|: 123
+Objective F = gamma - 0.8*(K/|U|): 0.8926
+Reported fitness (minimized): 0.892600
+Last convergence epoch: 15
+Convergence time: 11.0516 seconds
+Total time: 13.8145 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== MRFO ===
+Best N (n_cubes): 72
+Best overlap: 0.145
+Best gamma (Y): 0.990
+Best K = |C|: 120
+Objective F = gamma - 0.8*(K/|U|): 0.8940
+Reported fitness (minimized): 0.894000
+Last convergence epoch: 10
+Convergence time: 15.0773 seconds
+Total time: 27.4134 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== MSA ===
+Best N (n_cubes): 48
+Best overlap: 0.788
+Best gamma (Y): 0.979
+Best K = |C|: 135
+Objective F = gamma - 0.8*(K/|U|): 0.8710
+Reported fitness (minimized): 0.871000
+Last convergence epoch: 4
+Convergence time: 2.9834 seconds
+Total time: 11.9335 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== NGO ===
+Best N (n_cubes): 66
+Best overlap: 0.133
+Best gamma (Y): 0.985
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8938
+Reported fitness (minimized): 0.893800
+Last convergence epoch: 16
+Convergence time: 15.5572 seconds
+Total time: 18.3026 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== NMRA ===
+Best N (n_cubes): 28
+Best overlap: 0.308
+Best gamma (Y): 0.950
+Best K = |C|: 69
+Objective F = gamma - 0.8*(K/|U|): 0.8948
+Reported fitness (minimized): 0.894800
+Last convergence epoch: 12
+Convergence time: 14.6712 seconds
+Total time: 22.5711 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== OOA ===
+Best N (n_cubes): 66
+Best overlap: 0.117
+Best gamma (Y): 0.984
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8928
+Reported fitness (minimized): 0.892800
+Last convergence epoch: 18
+Convergence time: 67.0907 seconds
+Total time: 70.6218 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== PFA ===
+Best N (n_cubes): 116
+Best overlap: 0.100
+Best gamma (Y): 0.996
+Best K = |C|: 141
+Objective F = gamma - 0.8*(K/|U|): 0.8832
+Reported fitness (minimized): 0.883200
+Last convergence epoch: 19
+Convergence time: 20.3089 seconds
+Total time: 20.3089 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== POA ===
+Best N (n_cubes): 31
+Best overlap: 0.629
+Best gamma (Y): 0.959
+Best K = |C|: 81
+Objective F = gamma - 0.8*(K/|U|): 0.8942
+Reported fitness (minimized): 0.894200
+Last convergence epoch: 9
+Convergence time: 13.1823 seconds
+Total time: 26.3646 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== PSO ===
+Best N (n_cubes): 21
+Best overlap: 0.624
+Best gamma (Y): 0.941
+Best K = |C|: 63
+Objective F = gamma - 0.8*(K/|U|): 0.8906
+Reported fitness (minimized): 0.890600
+Last convergence epoch: 13
+Convergence time: 17.6594 seconds
+Total time: 25.2277 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== SCSO ===
+Best N (n_cubes): 77
+Best overlap: 0.100
+Best gamma (Y): 0.991
+Best K = |C|: 123
+Objective F = gamma - 0.8*(K/|U|): 0.8926
+Reported fitness (minimized): 0.892600
+Last convergence epoch: 4
+Convergence time: 1.9859 seconds
+Total time: 7.9435 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== SFO ===
+Best N (n_cubes): 66
+Best overlap: 0.100
+Best gamma (Y): 0.983
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8918
+Reported fitness (minimized): 0.891800
+Last convergence epoch: 19
+Convergence time: 68.3462 seconds
+Total time: 68.3462 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== SHO ===
+Best N (n_cubes): 14
+Best overlap: 0.100
+Best gamma (Y): 0.874
+Best K = |C|: 36
+Objective F = gamma - 0.8*(K/|U|): 0.8452
+Reported fitness (minimized): 0.845200
+Last convergence epoch: 14
+Convergence time: 81.4529 seconds
+Total time: 108.6038 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== SLO ===
+Best N (n_cubes): 66
+Best overlap: 0.141
+Best gamma (Y): 0.985
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8938
+Reported fitness (minimized): 0.893800
+Last convergence epoch: 18
+Convergence time: 14.4469 seconds
+Total time: 15.2073 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== SRSR ===
+Best N (n_cubes): 99
+Best overlap: 0.184
+Best gamma (Y): 0.995
+Best K = |C|: 147
+Objective F = gamma - 0.8*(K/|U|): 0.8774
+Reported fitness (minimized): 0.877400
+Last convergence epoch: 13
+Convergence time: 32.6547 seconds
+Total time: 46.6496 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== SSA ===
+Best N (n_cubes): 49
+Best overlap: 0.227
+Best gamma (Y): 0.966
+Best K = |C|: 102
+Objective F = gamma - 0.8*(K/|U|): 0.8844
+Reported fitness (minimized): 0.884400
+Last convergence epoch: 13
+Convergence time: 24.3950 seconds
+Total time: 34.8500 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== SSO ===
+Best N (n_cubes): 149
+Best overlap: 0.100
+Best gamma (Y): 0.995
+Best K = |C|: 168
+Objective F = gamma - 0.8*(K/|U|): 0.8606
+Reported fitness (minimized): 0.860600
+Last convergence epoch: 5
+Convergence time: 4.8097 seconds
+Total time: 16.0322 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== SSpiderA ===
+Best N (n_cubes): 72
+Best overlap: 0.145
+Best gamma (Y): 0.990
+Best K = |C|: 120
+Objective F = gamma - 0.8*(K/|U|): 0.8940
+Reported fitness (minimized): 0.894000
+Last convergence epoch: 6
+Convergence time: 8.3346 seconds
+Total time: 23.8132 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== SSpiderO ===
+Best N (n_cubes): 72
+Best overlap: 0.144
+Best gamma (Y): 0.990
+Best K = |C|: 120
+Objective F = gamma - 0.8*(K/|U|): 0.8940
+Reported fitness (minimized): 0.894000
+Last convergence epoch: 4
+Convergence time: 27.7395 seconds
+Total time: 110.9582 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== STO ===
+Best N (n_cubes): 66
+Best overlap: 0.146
+Best gamma (Y): 0.986
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8948
+Reported fitness (minimized): 0.894800
+Last convergence epoch: 12
+Convergence time: 18.0922 seconds
+Total time: 27.8341 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== SeaHO ===
+Best N (n_cubes): 77
+Best overlap: 0.100
+Best gamma (Y): 0.991
+Best K = |C|: 123
+Objective F = gamma - 0.8*(K/|U|): 0.8926
+Reported fitness (minimized): 0.892600
+Last convergence epoch: 0
+Convergence time: 0.1709 seconds
+Total time: 3.4171 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== ServalOA ===
+Best N (n_cubes): 66
+Best overlap: 0.116
+Best gamma (Y): 0.984
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8928
+Reported fitness (minimized): 0.892800
+Last convergence epoch: 10
+Convergence time: 18.9785 seconds
+Total time: 34.5064 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== TDO ===
+Best N (n_cubes): 77
+Best overlap: 0.100
+Best gamma (Y): 0.991
+Best K = |C|: 123
+Objective F = gamma - 0.8*(K/|U|): 0.8926
+Reported fitness (minimized): 0.892600
+Last convergence epoch: 10
+Convergence time: 9.0659 seconds
+Total time: 16.4835 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== TSO ===
+Best N (n_cubes): 23
+Best overlap: 0.699
+Best gamma (Y): 0.951
+Best K = |C|: 69
+Objective F = gamma - 0.8*(K/|U|): 0.8958
+Reported fitness (minimized): 0.895800
+Last convergence epoch: 8
+Convergence time: 10.6363 seconds
+Total time: 23.6361 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== WOA ===
+Best N (n_cubes): 72
+Best overlap: 0.112
+Best gamma (Y): 0.990
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8988
+Reported fitness (minimized): 0.898800
+Last convergence epoch: 11
+Convergence time: 7.0718 seconds
+Total time: 11.7863 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== WaOA ===
+Best N (n_cubes): 66
+Best overlap: 0.142
+Best gamma (Y): 0.986
+Best K = |C|: 114
+Objective F = gamma - 0.8*(K/|U|): 0.8948
+Reported fitness (minimized): 0.894800
+Last convergence epoch: 15
+Convergence time: 26.2105 seconds
+Total time: 32.7631 seconds
+
+=== Kết quả tối ưu (gamma - alpha * K/|U|) ===
+(alpha=0.8, Kmax=None)
+
+=== ZOA ===
+Best N (n_cubes): 72
+Best overlap: 0.129
+Best gamma (Y): 0.990
+Best K = |C|: 117
+Objective F = gamma - 0.8*(K/|U|): 0.8964
+Reported fitness (minimized): 0.896400
+Last convergence epoch: 18
+Convergence time: 17.1321 seconds
+Total time: 18.0338 seconds
+
